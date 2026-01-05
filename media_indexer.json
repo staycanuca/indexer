@@ -1,0 +1,9 @@
+{
+    "name": "Media Indexer",
+    "plugin": "plugin.video.indexer",
+    "priority": 100,
+    "play_movie": "plugin://plugin.video.indexer/?action=play_from_tmdb&media_type=movie&title={title}&tmdb_id={id}",
+    "play_tvshow": "plugin://plugin.video.indexer/?action=play_from_tmdb&media_type=episode&title={title}&tmdb_id={tmdb}&season={season}&episode={episode}",
+    "play_episode": "plugin://plugin.video.indexer/?action=play_from_tmdb&media_type=episode&title={title}&tmdb_id={tmdb}&season={season}&episode={episode}",
+    "is_resolvable": "true"
+}
